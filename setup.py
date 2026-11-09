@@ -11,6 +11,11 @@ Requires a CUDA toolkit (nvcc). On CPU-only machines the CUDA extension is skipp
 import os
 from setuptools import setup, find_packages
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 ext_modules = []
 cmdclass = {}
 try:
